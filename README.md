@@ -88,18 +88,9 @@ Values from the saved notebook run:
 
 In this run, the reflex survived the loss of half its sensory neurons, but the balance between muscles shifted. The outcome depends on **which** neurons are lost, so the damaged values change each time the notebook is run. Losing neurons tuned near the stimulus tends to weaken the response, while losing distant ones can strengthen it, because the model rescales its input to the surviving neurons.
 
-## Running the notebooks
+## Viewing the work
 
-**Google Colab:** open a notebook on GitHub, click **Open in Colab**, then choose **Runtime > Run all**.
-
-**Locally:**
-
-```bash
-git clone --branch Project https://github.com/harship123-source/NEUR-3002.git
-cd NEUR-3002
-pip install jupyter numpy matplotlib
-jupyter notebook
-```
+Click either notebook to read it on GitHub, with its code, saved outputs, and plots. To run one or change its values, click the **Open in Colab** badge at the top of the notebook.
 
 ### Things to try
 
