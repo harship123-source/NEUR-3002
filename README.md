@@ -76,17 +76,32 @@ Both notebooks use fixed seeds for the stimulus, giving **4.7 mA at 4.88 cm** fr
 
 ### Impaired reflex
 
-Values from the saved notebook run:
+Two cases with the same stimulus and the same number of lost neurons (12 of 24), differing only in **which** neurons were lost:
 
-| Motor pool | Intact peak (spikes/s) | Damaged peak (spikes/s) | Response vs. intact |
-|---|---:|---:|---:|
-| Tibialis anterior | 14.9 | 15.0 | 101% |
-| Peroneus longus | 24.9 | 29.5 | 124% |
-| Biceps femoris | 18.4 | 20.1 | 113% |
+| | Case 1: mostly distant neurons lost | Case 2: mostly nearby neurons lost |
+|---|---:|---:|
+| Lost among the 7 neurons closest to the stimulus | 2 | 6 |
+| Tibialis anterior, response vs. intact | 103% | 42% |
+| Peroneus longus, response vs. intact | 109% | 47% |
+| Biceps femoris, response vs. intact | 114% | 45% |
+| Opposing knee extensor | Fully suppressed | Partly suppressed (falls to about 4 spikes/s) |
 
-*Response vs. intact* compares the increase above the 5 spikes/s resting rate.
+*Response vs. intact* compares each peak's increase above the 5 spikes/s resting rate. 100% means no change.
 
-In this run, the reflex survived the loss of half its sensory neurons, but the balance between muscles shifted. The outcome depends on **which** neurons are lost, so the damaged values change each time the notebook is run. Losing neurons tuned near the stimulus tends to weaken the response, while losing distant ones can strengthen it, because the model rescales its input to the surviving neurons.
+- **Losing mostly distant neurons leaves the response close to intact.** The small increase in Case 1 reflects the model averaging over the surviving neurons, not a stronger reflex.
+- **Losing neurons near the stimulus weakens the response.** In Case 2, all three flexor-side responses fall to less than half of intact, and the opposing extensor is only partly inhibited.
+
+The reflex therefore depends on which neurons survive, not just how many.
+
+The notebook picks lost neurons at random on each run, so its saved output shows a different example from these two cases.
+
+<details>
+<summary>Neurons lost in each case</summary>
+
+- **Case 1:** N1, N2, N4, N6, N7, N8, N10, N13, N14, N19, N20, N22
+- **Case 2:** N3, N4, N5, N8, N10, N12, N13, N15, N16, N17, N18, N20
+
+</details>
 
 ## Viewing the work
 
