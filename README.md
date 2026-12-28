@@ -31,34 +31,9 @@ The model follows a stimulus on the forefoot through 24 sensory neurons to four 
 
 See the [`Project` branch](https://github.com/harship123-source/NEUR-3002/tree/Project) for the notebooks and slides.
 
-## Getting started
+## Viewing the work
 
-### Run in Google Colab
-
-Open any notebook on GitHub and click its **Open in Colab** badge, then choose **Runtime > Run all**.
-
-### Run locally
-
-You need Python 3 and Git.
-
-```bash
-git clone https://github.com/harship123-source/NEUR-3002.git
-cd NEUR-3002
-
-# Choose a branch
-git checkout Homeworks    # or: git checkout Project
-
-pip install jupyter numpy matplotlib seaborn pandas scikit-learn spacy
-jupyter notebook
-```
-
-The clustering notebook also needs a spaCy language model. Its first code cell installs it, or you can run:
-
-```bash
-python -m spacy download en_core_web_md
-```
-
-The project notebooks need only NumPy and Matplotlib.
+Click any notebook to read it on GitHub, with its code, saved outputs, and plots. To run one or change its values, click the **Open in Colab** badge at the top of the notebook.
 
 ## Acknowledgments
 
